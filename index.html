@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="39 коротких конспектов о передаче данных, работе приложений и защите соединений.">
+    <meta name="theme-color" content="#201e1c">
+    <title>Сетевые протоколы</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Перейти к содержанию</a>
+    <header class="site-header">
+        <div class="frame header-inner">
+            <a class="site-name" href="index.html">Как работает интернет</a>
+            <nav class="section-menu" aria-label="Разделы сайта">
+                <a href="index.html" aria-current="page">Все</a>
+                <a href="core.html">Основные</a>
+                <a href="application.html">Прикладные</a>
+                <a href="security.html">Безопасность</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" class="frame" tabindex="-1">
+        <div class="home-intro">
+            <h1>Сетевые протоколы</h1>
+            <p>Конспекты о передаче данных, работе приложений и защите соединений.</p>
+        </div>
+
+        <section id="catalog" class="catalog" aria-labelledby="catalog-title">
+            <div class="catalog-heading">
+                <h2 id="catalog-title">Оглавление</h2>
+                <div class="catalog-search" role="search" hidden>
+                    <label for="catalog-query">Поиск по конспектам</label>
+                    <input type="search" id="catalog-query" placeholder="Например, DNS или Wi-Fi" autocomplete="off">
+                    <span id="search-status" class="visually-hidden" role="status"></span>
+                </div>
+            </div>
+            <div class="catalog-grid">
+                <section class="catalog-group">
+                    <h3><a href="core.html">Основные</a></h3>
+                    <ul>
+                        <li class="catalog-entry">
+                            <a href="core.html#quic">
+                                <strong>QUIC</strong>
+                                <span>Транспорт для HTTP/3</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="core.html#tcp">
+                                <strong>TCP</strong>
+                                <span>Надёжная передача потока данных</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="core.html#udp">
+                                <strong>UDP</strong>
+                                <span>Передача отдельных датаграмм</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="core.html#ip">
+                                <strong>IP</strong>
+                                <span>Адресация и доставка пакетов</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="core.html#bgp">
+                                <strong>BGP</strong>
+                                <span>Маршрутизация между сетями</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="core.html#ipv6">
+                                <strong>IPv6</strong>
+                                <span>Адреса длиной 128 бит</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="core.html#icmp">
+                                <strong>ICMP</strong>
+                                <span>Служебные сообщения сети</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="core.html#igmp">
+                                <strong>IGMP</strong>
+                                <span>Подписка на групповой поток IPv4</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="core.html#ethernet">
+                                <strong>Ethernet</strong>
+                                <span>Кадры и коммутаторы</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="core.html#pppoe">
+                                <strong>PPPoE</strong>
+                                <span>Соединение с провайдером поверх Ethernet</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="core.html#wi-fi">
+                                <strong>Wi-Fi</strong>
+                                <span>Подключение по беспроводной сети</span>
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+                <section class="catalog-group">
+                    <h3><a href="application.html">Прикладные</a></h3>
+                    <ul>
+                        <li class="catalog-entry">
+                            <a href="application.html#http">
+                                <strong>HTTP</strong>
+                                <span>Запросы и ответы веб-сервера</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="application.html#websocket">
+                                <strong>WebSocket</strong>
+                                <span>Двусторонний обмен с веб-сервером</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="application.html#webrtc">
+                                <strong>WebRTC</strong>
+                                <span>Звонки и обмен данными в браузере</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="application.html#sip">
+                                <strong>SIP</strong>
+                                <span>Установка и завершение звонка</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="application.html#rtsp">
+                                <strong>RTSP</strong>
+                                <span>Управление потоком с камеры</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="application.html#rtmp">
+                                <strong>RTMP</strong>
+                                <span>Отправка прямой трансляции</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="application.html#dns">
+                                <strong>DNS</strong>
+                                <span>Поиск IP-адреса по имени</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="application.html#dhcp">
+                                <strong>DHCP</strong>
+                                <span>Автоматическая выдача настроек</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="application.html#ntp">
+                                <strong>NTP</strong>
+                                <span>Синхронизация времени в сети</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="application.html#captive-portal">
+                                <strong>Captive Portal</strong>
+                                <span>Страница входа в общественную сеть</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="application.html#smtp">
+                                <strong>SMTP</strong>
+                                <span>Отправка и пересылка писем</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="application.html#pop3">
+                                <strong>POP3</strong>
+                                <span>Загрузка писем с сервера</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="application.html#imap">
+                                <strong>IMAP</strong>
+                                <span>Синхронизация почтового ящика</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="application.html#ftp">
+                                <strong>FTP</strong>
+                                <span>Передача файлов между клиентом и сервером</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="application.html#smb">
+                                <strong>SMB</strong>
+                                <span>Доступ к общим папкам и файлам</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="application.html#http-proxy">
+                                <strong>HTTP Proxy</strong>
+                                <span>Веб-прокси на стороне клиента</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="application.html#socks5">
+                                <strong>SOCKS5</strong>
+                                <span>Прокси для разных приложений</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="application.html#reverse-proxy">
+                                <strong>Reverse Proxy</strong>
+                                <span>Прокси на стороне веб-сервера</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="application.html#modbus">
+                                <strong>Modbus</strong>
+                                <span>Обмен данными с промышленными устройствами</span>
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+                <section class="catalog-group">
+                    <h3><a href="security.html">Безопасность</a></h3>
+                    <ul>
+                        <li class="catalog-entry">
+                            <a href="security.html#https">
+                                <strong>HTTPS</strong>
+                                <span>HTTP по защищённому соединению</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="security.html#doh">
+                                <strong>DNS over HTTPS</strong>
+                                <span>Шифрование запросов к DNS</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="security.html#dnssec">
+                                <strong>DNSSEC</strong>
+                                <span>Подписи записей DNS</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="security.html#wpa3">
+                                <strong>WPA3</strong>
+                                <span>Защита беспроводного соединения</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="security.html#radius">
+                                <strong>RADIUS</strong>
+                                <span>Централизованная проверка доступа</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="security.html#ssh">
+                                <strong>SSH</strong>
+                                <span>Защищённый доступ к удалённому компьютеру</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="security.html#tls">
+                                <strong>TLS/SSL</strong>
+                                <span>Шифрование и проверка подлинности</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="security.html#wireguard">
+                                <strong>WireGuard</strong>
+                                <span>Шифрованный VPN-туннель поверх UDP</span>
+                            </a>
+                        </li>
+                        <li class="catalog-entry">
+                            <a href="security.html#ipsec">
+                                <strong>IPsec</strong>
+                                <span>Защита трафика на уровне IP</span>
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+            <p class="search-empty" id="search-empty" hidden>По этому запросу заметок нет.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="frame">Конспекты по материалам <a href="https://protocol-explorer-alpha.vercel.app/">Protocol
+                Explorer</a>.</div>
+    </footer>
+</body>
+
+</html>
